@@ -1,5 +1,4 @@
 # Tasks
-- [x] Show Manmadha and Eshaaa beneath the sign-in emojis.
-- [x] Update both existing account codes securely.
-- [x] Permanently delete existing shared chat messages and verify the empty chat.
-- [ ] Restore the database from a daily backup dated before the messages were deleted; waiting for the user to restore the selected snapshot.
+- [x] Restore the existing account display names to Manmadha and Likhitha.
+- [ ] Restore the previous sign-in codes through trusted account management.
+- [ ] Restore shared messages from the user-selected daily backup; this replaces the full database and schema.

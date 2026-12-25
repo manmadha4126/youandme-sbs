@@ -6,7 +6,7 @@ test("the existing male account is named Manmadha", () => {
   assert.equal(CHAT_ACCOUNTS.find((account) => account.username === "manmadha")?.displayName, "Manmadha");
 });
 
-test("the existing female account is named Eshaaa without creating another account", () => {
-  assert.equal(CHAT_ACCOUNTS.find((account) => account.username === "likhitha")?.displayName, "Eshaaa");
+test("the existing female account is named Likhitha without creating another account", () => {
+  assert.equal(CHAT_ACCOUNTS.find((account) => account.username === "likhitha")?.displayName, "Likhitha");
   assert.equal(CHAT_ACCOUNTS.length, 2);
 });
